@@ -68,6 +68,21 @@ public class Main {
 //        }
 //
 //        scanner.close();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         //16.12.2026
         //Task1) Verilmiş array-i artan (ascending) və azalan (descending) qaydada sırala
 //        int [] arr = {1,-2,-33,4,45,-8,7,2,9,10};

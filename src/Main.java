@@ -1,3 +1,4 @@
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class Main {
@@ -51,21 +52,72 @@ public class Main {
 //            System.out.println(arr[i]);
 //        }
         //Task6) İstifadəçi bir ədəd daxil edir. Bu ədəd arraydadırsa indeksini, yoxdursa "Tapılmadı" yaz.
-        Scanner scanner = new Scanner(System.in);
-        int [] arr = {1,-2,-33,4,45,-8,7,-2,9,10};
-        boolean isExist = false;
-        System.out.println("Type any number");
-        int number = scanner.nextInt();
-        for(int i =0; i<arr.length; i++) {
-            if(number == arr[i]) {
-               isExist = true;
-                System.out.println("Index of the number is " + i);
+//        Scanner scanner = new Scanner(System.in);
+//        int [] arr = {1,-2,-33,4,45,-8,7,-2,9,10};
+//        boolean isExist = false;
+//        System.out.println("Type any number");
+//        int number = scanner.nextInt();
+//        for(int i =0; i<arr.length; i++) {
+//            if(number == arr[i]) {
+//               isExist = true;
+//                System.out.println("Index of the number is " + i);
+//            }
+//        }
+//        if(!isExist) {
+//            System.out.println("This number not found");
+//        }
+//
+//        scanner.close();
+        //16.12.2026
+        //Task1) Verilmiş array-i artan (ascending) və azalan (descending) qaydada sırala
+//        int [] arr = {1,-2,-33,4,45,-8,7,2,9,10};
+//        for (int i = 0; i<arr.length; i++) {
+//            for(int j = i + 1; j<arr.length; j++ ) {
+//                int temp;
+//                if (arr[i]<arr[j]) {
+//                    //eks neticeni almaq ucun if(arr[i]>arr[j])
+//                    temp = arr[i];
+//                    arr[i] = arr[j];
+//                    arr[j] = temp;
+//                }
+//            }
+//        }
+//        System.out.println(Arrays.toString(arr));
+        //Task2) İki indeksdəki elementlərin yerini dəyişilməsi(Swap):
+        //İstifadəçidən 2 indeks al və həmin indekslərdəki qiymətlərin yerini dəyiş.
+//        Scanner scanner = new Scanner(System.in);
+//        int [] arr = {1,-2,-33,4,45,-8,7,-2,9,10};
+//        System.out.println("Type first index to swap");
+//        int index1 = scanner.nextInt();
+//        System.out.println("Type second index to swap");
+//        int index2 = scanner.nextInt();
+//        if(0<=index1 && index1<arr.length && 0<=index2 && index2 <arr.length) {
+//            int temp = arr[index1];
+//            arr[index1] = arr[index2];
+//            arr[index2] = temp;
+//            System.out.println(Arrays.toString(arr));
+//        } else {
+//            System.out.println("Index not found in array");
+//        }
+//
+//
+//        scanner.close();
+        //Task3) Array-dən yalnız cüt ədədləri saxla, tək ədədləri sil.
+        int [] arr = {3,-2,-33,4,46,-8,7,-2,9,10};
+        int count = 0;
+        int index = 0;
+        for (int i = 0; i<arr.length; i++) {
+            if(arr[i]%2 ==0) {
+                count++;
             }
         }
-        if(!isExist) {
-            System.out.println("This number not found");
+        int [] newArray = new int [count];
+        for (int i = 0; i<arr.length; i++) {
+            if(arr[i]%2 ==0) {
+                newArray[index] = arr[i];
+                index++;
+            }
         }
-
-        scanner.close();
+        System.out.println(Arrays.toString(newArray));
     }
 }
